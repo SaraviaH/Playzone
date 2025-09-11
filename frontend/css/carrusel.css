@@ -1,0 +1,65 @@
+.carrusel-contenedor {
+    overflow: hidden;
+    position: relative;
+    width: 100vw;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.carrusel-pistas {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carrusel-diapositiva {
+    flex: 0 0 100%;
+    position: relative;
+}
+
+.imagen-carrusel {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+    opacity: 0.9;
+}
+
+.contenido-carrusel {
+    position: absolute;
+    bottom: 20%;
+    left: 10%;
+    max-width: 500px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.progreso-barra {
+    width: 100%;
+    height: 4px;
+    background-color: rgba(253, 253, 253, 0.3);
+    overflow: hidden;
+}
+
+.progreso-valor {
+    height: 100%;
+    width: 0%;
+    background-color: #FF3B3B;
+    animation: progreso 5s linear infinite;
+}
+
+@keyframes progreso {
+    0% { width: 0%; }
+    100% { width: 100%; }
+}
+
+.btn-categoria {
+    background-color: #FF3B3B;
+    color: white;
+    transition: all 0.3s;
+}
+
+.btn-categoria:hover {
+    background-color: #FFD93D;
+    color: #333333;
+}
